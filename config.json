@@ -1,5 +1,5 @@
 {
-  "server_key_url": "https://demo04.doanhnghiepso.io.vn/api.php",
+  "server_key_url": "https://demo04.doanhnghiepso.io.vn/verify.php",
   "status": "active",
   "version": "4.0"
 }
